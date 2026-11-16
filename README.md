@@ -1,2 +1,2 @@
-# projetoentretenimento
-Projeto Entretenimento (nome temporário)
+# projetominhaestante
+Projeto Minha Estante (nome temporário)
