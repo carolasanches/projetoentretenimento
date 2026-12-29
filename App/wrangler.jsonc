@@ -1,8 +1,8 @@
 {
-  "name": "projetoentretenimento",
+  "name": "minha-estante",
   "compatibility_date": "2026-12-29",
   "assets": {
-    "directory": ".",
+    "directory": "./dist",
     "not_found_handling": "single-page-application"
   }
 }
