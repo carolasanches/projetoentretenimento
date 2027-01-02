@@ -1,5 +1,5 @@
 import { supabase } from '../lib/supabase';
-import { MediaCategory } from '../types/models';
+import type { MediaCategory } from '../types/models';
 
 export interface SearchResultItem {
   externalId: string;

@@ -1,5 +1,5 @@
 import { supabase } from '../lib/supabase';
-import { MediaItem, Club } from '../types/models';
+import type { MediaItem } from '../types/models';
 
 // === AUTENTICAÇÃO ===
 export const authService = {
